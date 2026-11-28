@@ -1,0 +1,30 @@
+# Bdayora
+
+Bdayora is a free browser-based birthday wish link generator. It helps anyone create a personalized birthday greeting, choose one of 18 visual designs, select a greeting language, and share a link to a lightweight celebration page. No account or app is required.
+
+## Features
+
+- Local browser-side generation and a live greeting preview.
+- Eighteen themes across romantic, cute, luxury, fun and colorful, minimal, and special categories.
+- Greeting support for English, Hindi, Spanish, French, German, Portuguese, Arabic, Bengali, Gujarati, Tamil, Telugu, Marathi, Indonesian, Japanese, and Simplified Chinese.
+- Copy, WhatsApp, native share, greeting-message copy, and downloadable card actions where the browser supports them.
+- Responsive recipient celebration view with optional motion that respects reduced-motion preferences.
+
+## Shareable links and privacy
+
+A greeting link encodes its recipient name, selected theme, language, and optional message in query parameters. The content is generated in the visitor's browser; Bdayora does not use a database to store greetings. Anyone who receives or can access the link may see the greeting. Users should share thoughtfully. Static social crawlers receive a generic Bdayora preview; query parameters do not create personalized social preview images.
+
+## Official information
+
+- Website: https://bdayora.com/
+- About: https://bdayora.com/about/
+- Privacy: https://bdayora.com/privacy-policy/
+- Terms: https://bdayora.com/terms/
+- Disclaimer: https://bdayora.com/disclaimer/
+- Contact: https://bdayora.com/contact/
+- Accessibility: https://bdayora.com/accessibility/
+- Support: support.mrbeltolayn@gmail.com
+- Parent brand: MR BELTOLAYN
+- Founder attribution: MR REHAN / Instagram's Captain
+
+The public origin and contact details should be verified before production launch. This file is descriptive only and is not a guarantee of search ranking.
