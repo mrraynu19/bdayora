@@ -429,6 +429,7 @@
       byId('celebration-mode').hidden = true;
       byId('app-shell').hidden = false;
       resetGenerator();
+      window.BDAYORA_LOAD_GENERATOR_ADS?.();
     });
     byId('current-year').textContent = String(new Date().getFullYear());
     document.querySelectorAll('a[href="#generator"]').forEach(link => link.addEventListener('click', () => window.setTimeout(() => name.focus({preventScroll:true}), 350)));

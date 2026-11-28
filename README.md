@@ -10,7 +10,7 @@ The project’s managed Preview serves the `public/` directory. For an independe
 python3 -m http.server 3000 --directory public
 ```
 
-Then open `http://localhost:3000/`. `python3 tools/build_pages.py` regenerates the static supporting pages from the content in the source script.
+Then open `http://localhost:3000/`. `python3 tools/build_pages.py` regenerates the static supporting pages from the content in the source script. Run `node tests/smoke-check.js`, `node tests/ads-check.js`, and `python3 tests/static-check.py` for the current project checks.
 
 ## Cloudflare Pages
 
@@ -20,7 +20,7 @@ The PRD names `https://bdayora.com` as its intended domain, but purchase and dom
 
 ## Product and privacy notes
 
-Greeting names and optional messages are encoded in query parameters, not kept in an application database. Anyone who can access a complete greeting link may view its content. Only the selected language preference is saved in local storage. The site contains no product analytics or advertising script. Static hosting providers may process request logs, which can include full URLs. Google Fonts is requested from its provider. Read and update the privacy draft against the final hosting configuration.
+Greeting names and optional messages are encoded in query parameters, not kept in an application database. Anyone who can access a complete greeting link may view its content. Only the selected language preference is saved in local storage. The generator can load the individually configured Adsterra formats; the shared-greeting mode suppresses the ad module and all advertising requests. Social Bar and Popunder are off by default. The privacy policy describes the third-party ad behavior and remaining consent review. Static hosting providers may process request logs, which can include full URLs. Google Fonts is requested from its provider. Read and update the privacy draft against the final hosting configuration.
 
 The generic social image intentionally does not promise unique recipient-name previews: a static HTML page cannot create a distinct Open Graph card for each query URL. Native sharing and greeting-card downloads depend on browser support.
 

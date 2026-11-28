@@ -2,7 +2,7 @@
 
 ## Scope and approach
 
-Deliver a static, responsive website with no account system, server, database, payment, or third-party API. The single-page app at `/` switches between generator and recipient celebration mode from validated URL parameters. Support information pages are standalone crawlable HTML at `/about/`, `/privacy-policy/`, `/terms/`, `/disclaimer/`, `/contact/`, and `/accessibility/`. Browser code will build user-controlled content through safe DOM APIs, with URLSearchParams as the link format and no greeting-content persistence or analytics.
+Deliver a static, responsive website with no account system, server, database, payment, or third-party API. The single-page app at `/` switches between generator and recipient celebration mode from validated URL parameters. Support information pages are standalone crawlable HTML at `/about/`, `/privacy-policy/`, `/terms/`, `/disclaimer/`, `/contact/`, and `/accessibility/`. Browser code will build user-controlled content through safe DOM APIs, with URLSearchParams as the link format and no greeting-content persistence or analytics. The existing single-page route will use an inline, CSP-hashed preflight gate to load the centralized ad module only when no greeting parameter is present; generator ads are created separately from recipient actions.
 
 Core areas: shared identity and responsive styles; centralized locale resources for 15 greeting languages; 18 data-driven template designs with category filters; live preview; link generation/copy/WhatsApp/native share/message copy/card download; celebration confetti and motion preferences; support pages; static metadata and deployment files. Use only HTML, CSS, SVG, vanilla JavaScript, Canvas, and Web APIs. Keep Cloudflare Pages as a static deployment target with no build dependencies.
 
@@ -10,7 +10,7 @@ Core areas: shared identity and responsive styles; centralized locale resources 
 
 - `index.html`: content-bearing homepage, generator/celebration shells, metadata and structured data.
 - `assets/css/`: design tokens, layout, components, template treatments, reduced-motion/responsive behavior.
-- `assets/js/`: locale loading, template definitions, validation, generator, celebration/confetti, sharing, app coordination.
+- `assets/js/`: locale loading, template definitions, validation, generator, celebration/confetti, sharing, app coordination, and centralized generator-only advertising configuration.
 - `locales/*.json`: centralized UI strings and greeting text for each supported language.
 - `assets/`: original wordmark, favicon, app/social icons, and the custom hero illustration.
 - `about/index.html`, `privacy-policy/index.html`, `terms/index.html`, `disclaimer/index.html`, `contact/index.html`, `accessibility/index.html`: crawlable support pages with consistent navigation and breadcrumbs.

@@ -24,6 +24,7 @@ A greeting link encodes its recipient name, selected theme, language, and option
 - Contact: https://bdayora.com/contact/
 - Accessibility: https://bdayora.com/accessibility/
 - Support: support.mrbeltolayn@gmail.com
+- Advertising: enabled, clearly labeled formats are confined to the main Generator; shared greeting links remain ad-free.
 - Parent brand: MR BELTOLAYN
 - Attribution: Powered by MR BELTOLAYN; Made & Founded by @m_r_rehan_23
 

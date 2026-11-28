@@ -11,6 +11,7 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preload" as="image" href="/assets/hero-birthday.webp" fetchpriority="high">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Bdayora">
   <meta property="og:url" content="https://bdayora.com/">
@@ -33,8 +34,8 @@
     "@context":"https://schema.org",
     "@graph":[
       {"@type":"WebSite","@id":"https://bdayora.com/#website","url":"https://bdayora.com/","name":"Bdayora","description":"A free birthday wish link generator for creating and sharing personalized greetings."},
-      {"@type":"Organization","@id":"https://bdayora.com/#organization","name":"Bdayora","url":"https://bdayora.com/","email":"support.mrbeltolayn@gmail.com","parentOrganization":{"@type":"Organization","name":"MR BELTOLAYN"}},
-      {"@type":"WebApplication","name":"Bdayora Birthday Wish Link Generator","url":"https://bdayora.com/","applicationCategory":"LifestyleApplication","operatingSystem":"Any modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Create a personalized birthday greeting link in your browser without an account."}
+      {"@type":"Organization","@id":"https://bdayora.com/#organization","name":"Bdayora","url":"https://bdayora.com/","email":"support.mrbeltolayn@gmail.com","logo":{"@type":"ImageObject","url":"https://bdayora.com/assets/logo.svg"},"parentOrganization":{"@type":"Organization","name":"MR BELTOLAYN"}},
+      {"@type":"WebApplication","name":"Bdayora Birthday Wish Link Generator","url":"https://bdayora.com/","applicationCategory":"LifestyleApplication","operatingSystem":"Any modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Create a personalized birthday greeting link in your browser without an account.","inLanguage":["en","hi","es","fr","de","pt","ar","bn","gu","ta","te","mr","id","ja","zh"],"isAccessibleForFree":true}
     ]
   }
   </script>
@@ -49,6 +50,7 @@
     {"@type":"Question","name":"Can I create birthday wishes in other languages?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose from 15 greeting languages, including English, Hindi, Spanish, French, Arabic, Bengali, Japanese and more."}}
   ]}
   </script>
+  <script id="bdayora-ads-gate">(()=>{const blocked=()=>{try{const p=new URLSearchParams(location.search);return ['name','theme','msg','lang','v'].some(k=>p.has(k))}catch(_){return true}};let requested=false;window.BDAYORA_LOAD_GENERATOR_ADS=()=>{if(blocked()||requested)return;requested=true;const s=document.createElement('script');s.id='bdayora-ads-config';s.src='/assets/js/ads-config.js';s.async=true;document.head.append(s)};if(!blocked())window.BDAYORA_LOAD_GENERATOR_ADS()})();</script>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
