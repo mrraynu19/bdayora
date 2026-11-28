@@ -12,7 +12,7 @@ PAGES = {
 <h2>Our mission</h2><p>“To make sharing birthday happiness effortless for everyone, everywhere.”</p>
 <h2>How it works</h2><p>The greeting is assembled in your browser. The shareable link carries the recipient’s name, selected design, greeting language, and optional message as URL parameters. Anyone with the link may be able to view that greeting, so share it thoughtfully. Social platforms may show a generic Bdayora preview rather than a unique preview for every greeting.</p>
 <h2>What we value</h2><p>Warmth, creativity, simplicity, accessibility, and respect for the people who use the service. The core product is free and does not ask visitors to create an account.</p>
-<h2>Brand and founder</h2><p>Bdayora is powered by <strong>MR BELTOLAYN</strong> and founded by <strong>MR REHAN</strong>, also attributed as Instagram’s Captain. Find the founder on <a href="https://www.instagram.com/m_r_rehan_23/" target="_blank" rel="noopener noreferrer">Instagram @m_r_rehan_23</a>.</p>
+<h2>Brand attribution</h2><p><strong>Powered by MR BELTOLAYN</strong></p><p><strong>Made &amp; Founded by</strong> <a href="https://www.instagram.com/m_r_rehan_23/" target="_blank" rel="noopener noreferrer">@m_r_rehan_23</a></p>
 <p>Questions? Contact <a href="mailto:support.mrbeltolayn@gmail.com">support.mrbeltolayn@gmail.com</a>.</p>'''
     },
     "privacy-policy": {
@@ -58,7 +58,7 @@ PAGES = {
         "heading": "Contact Us",
         "body": '''<p>Have a question about creating or opening a Bdayora birthday wish? We welcome product and accessibility feedback.</p>
 <h2>Email support</h2><p><a href="mailto:support.mrbeltolayn@gmail.com">support.mrbeltolayn@gmail.com</a></p>
-<h2>Instagram</h2><p><a href="https://www.instagram.com/m_r_rehan_23/" target="_blank" rel="noopener noreferrer">@ m_r_rehan_23 on Instagram</a> <span class="page-copy">(opens in a new tab)</span></p>
+<h2>Social profile</h2><p><a href="https://www.instagram.com/m_r_rehan_23/" target="_blank" rel="noopener noreferrer">@m_r_rehan_23</a> <span class="page-copy">(opens in a new tab)</span></p>
 <p>Please do not email sensitive personal information. The name and message in a greeting are embedded in its URL.</p>'''
     },
     "accessibility": {
@@ -101,7 +101,7 @@ def render(slug, page):
 <body class="support-page">
   <header class="support-header"><div class="page-width support-head-inner"><a class="brand" href="/" aria-label="Bdayora home"><img src="/assets/logo.svg" width="142" height="42" alt="Bdayora — Make Their Day Magical"></a><a class="text-link" href="/#generator">Create a birthday wish <span aria-hidden="true">→</span></a></div></header>
   <main class="support-main"><div class="page-width"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">{html.escape(page["heading"])}</span></nav><article class="support-card"><h1>{html.escape(page["heading"])}</h1>{page["body"]}<h2>Explore Bdayora</h2><p>Create a free personalized birthday surprise on the <a href="/">Bdayora home page</a>. Learn more:</p><ul>{nav}</ul></article></div></main>
-  <footer class="support-footer"><div class="page-width support-footer-inner"><span>© Bdayora · Make Their Day Magical.</span><span>Powered by <strong>MR BELTOLAYN</strong></span><a href="mailto:support.mrbeltolayn@gmail.com">support.mrbeltolayn@gmail.com</a></div></footer>
+  <footer class="support-footer"><div class="page-width support-footer-inner"><span>© Bdayora · Make Their Day Magical.</span><span>Powered by <strong>MR BELTOLAYN</strong></span><span>Made &amp; Founded by <a href="https://www.instagram.com/m_r_rehan_23/" target="_blank" rel="noopener noreferrer">@m_r_rehan_23</a></span><a href="mailto:support.mrbeltolayn@gmail.com">Support: support.mrbeltolayn@gmail.com</a></div></footer>
 </body></html>'''
 
 for slug, page in PAGES.items():

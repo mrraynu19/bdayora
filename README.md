@@ -26,4 +26,4 @@ The generic social image intentionally does not promise unique recipient-name pr
 
 ## Production review still required
 
-The six information pages are launch drafts, not legal advice or legal approval. Have the Privacy Policy, Terms, and Disclaimer reviewed for the actual jurisdictions and hosting behavior. Have all 15 language resources reviewed by native speakers before public launch. Verify founder/parent-brand facts and the intended domain. No Cloudflare publication or custom-domain connection has been performed as part of this build.
+The six information pages are launch drafts, not legal advice or legal approval. Have the Privacy Policy, Terms, and Disclaimer reviewed for the actual jurisdictions and hosting behavior. Have all 15 language resources reviewed by native speakers before public launch. Verify parent-brand facts and the intended domain. No Cloudflare publication or custom-domain connection has been performed as part of this build.

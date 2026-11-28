@@ -25,6 +25,6 @@ A greeting link encodes its recipient name, selected theme, language, and option
 - Accessibility: https://bdayora.com/accessibility/
 - Support: support.mrbeltolayn@gmail.com
 - Parent brand: MR BELTOLAYN
-- Founder attribution: MR REHAN / Instagram's Captain
+- Attribution: Powered by MR BELTOLAYN; Made & Founded by @m_r_rehan_23
 
 The public origin and contact details should be verified before production launch. This file is descriptive only and is not a guarantee of search ranking.
